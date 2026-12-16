@@ -1,0 +1,11 @@
+{
+  "name": "auto-theme",
+  "owner": { "name": "auto-theme" },
+  "plugins": [
+    {
+      "name": "auto-theme",
+      "source": "./",
+      "description": "Gives each session a backdrop that fits what it is doing."
+    }
+  ]
+}

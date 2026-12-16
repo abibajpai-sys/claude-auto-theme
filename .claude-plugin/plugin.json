@@ -1,0 +1,6 @@
+{
+  "name": "auto-theme",
+  "version": "0.1.0",
+  "description": "Gives each session a backdrop that fits what it is doing: code, research, design or writing, money and planning, data, or games.",
+  "types": "./types/index.d.ts"
+}
